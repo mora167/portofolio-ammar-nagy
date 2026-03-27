@@ -1,0 +1,243 @@
+:root {
+    --nav-bg: #ffffff;
+    --text-main: #2e1065;
+    --span-color: #8b5cf6;
+    --toggle-bg: #800080; 
+    --burger-line: #333;
+}
+
+[data-theme="dark"] {
+    --nav-bg: #2e1065; 
+    --text-main: #e9d5ff; 
+    --span-color: #a78bfa;
+    --toggle-bg: #4c1d95;
+    --burger-line: #e9d5ff;
+}
+
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+body { 
+    background-color: var(--nav-bg); 
+    color: var(--text-main);
+    font-family: sans-serif;
+}
+
+.navbar { background-color: var(--nav-bg) !important; z-index: 1000; }
+.nav-link { color: var(--text-main) !important; font-weight: 500; }
+
+.logo-dark { display: none; }
+[data-theme="dark"] .logo-light { display: none; }
+[data-theme="dark"] .logo-dark { display: inline-block; }
+
+.toggle {
+    background-color: var(--toggle-bg); width: 48px; height: 48px;
+    border-radius: 50%; display: grid; place-items: center; cursor: pointer;
+    transition: 0.4s;
+}
+.input { display: none; }
+.icon { grid-column: 1/1; grid-row: 1/1; transition: 0.5s; }
+.icon--sun { transform: scale(0); color: #ffcf33; }
+#switch:checked + .icon--moon { transform: rotate(360deg) scale(0); }
+#switch:checked ~ .icon--sun { transform: scale(1) rotate(360deg); }
+
+.about-title { color: var(--text-main); }
+.about-title span { color: var(--span-color); }
+.about-content { line-height: 1.8; font-size: 1.1rem; }
+
+.feature-card {
+    background: rgba(139, 92, 246, 0.05);
+    border: 1px solid rgba(139, 92, 246, 0.1);
+    padding: 30px;
+    border-radius: 20px;
+    transition: 0.3s ease;
+    height: 100%;
+}
+
+[data-theme="dark"] .feature-card {
+    background: rgba(255, 255, 255, 0.03);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--span-color);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.icon-box {
+    width: 50px; height: 50px;
+    background: var(--span-color);
+    color: white;
+    display: grid; place-items: center;
+    border-radius: 12px; margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.feature-card h5 { color: var(--text-main); font-weight: 700; }
+.feature-card p { opacity: 0.7; font-size: 0.95rem; }
+
+.popup input { display: none; }
+.burger {
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(0,0,0,0.05); width: 45px; height: 45px;
+    border-radius: 50%; cursor: pointer; position: relative;
+}
+.burger span { height: 2px; width: 20px; background: var(--burger-line); position: absolute; transition: 0.3s; }
+.burger span:nth-child(1) { top: 15px; }
+.burger span:nth-child(2) { bottom: 15px; }
+.burger span:nth-child(3) { top: 50%; transform: translateY(-50%); }
+#burger-check:checked + .burger span:nth-child(1) { top: 50%; transform: translateY(-50%) rotate(45deg); }
+#burger-check:checked + .burger span:nth-child(2) { bottom: 50%; transform: translateY(50%) rotate(-45deg); }
+#burger-check:checked + .burger span:nth-child(3) { opacity: 0; }
+
+.stats-container {
+    background: rgba(139, 92, 246, 0.03);
+    border-radius: 30px;
+    border: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.stat-item h3 {
+    color: var(--span-color);
+    margin-bottom: 5px;
+    font-size: 1.8rem;
+}
+
+.stat-item p {
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.8;
+}
+
+.testimonial-card {
+    max-width: 700px;
+    padding: 40px;
+    background: var(--nav-bg);
+    border-radius: 25px;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+[data-theme="dark"] .testimonial-card {
+    background: rgba(255, 255, 255, 0.02);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    filter: invert(1) grayscale(100) brightness(0.5);
+}
+
+[data-theme="dark"] .carousel-control-prev-icon, 
+[data-theme="dark"] .carousel-control-next-icon {
+    filter: none;
+}
+
+.frontend-perks li {
+    font-size: 1.05rem;
+    font-weight: 500;
+}
+.text-success { color: var(--span-color) !important; }
+
+.feature-card:hover {
+    transform: translateY(-12px);
+    border-color: var(--span-color);
+    background: rgba(139, 92, 246, 0.08); 
+    box-shadow: 0 20px 40px rgba(139, 92, 246, 0.15);
+}
+
+.feature-card:hover .icon-box {
+    transform: scale(1.1) rotate(10deg); 
+    background: var(--text-main);
+    color: var(--nav-bg);
+}
+
+.stat-item {
+    transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: scale(1.15);
+}
+
+.stat-item:hover h3 {
+    text-shadow: 0 0 15px var(--span-color); 
+}
+
+.skills-section {
+    background-color: var(--skills-bg);
+    transition: background 0.3s ease;
+}
+
+.skills-title span {
+    color: var(--accent-purple);
+}
+
+.skill-card {
+    height: 100%;
+    background-color: var(--card-bg);
+    padding: 2rem;
+    border-radius: 16px;
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+body.dark-mode .skill-card {
+    border-color: rgba(255,255,255,0.1);
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+}
+
+.skill-icon-wrap i {
+    font-size: 2.5rem;
+}
+
+.skill-name { color: var(--text-main); font-weight: bold; }
+.skill-meta { color: var(--text-muted); font-size: 0.9rem; }
+
+.custom-progress {
+    height: 8px;
+    background-color: var(--progress-track);
+    border-radius: 10px;
+    margin: 15px 0 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6d28d9, #a78bfa);
+    border-radius: 10px;
+}
+
+.skill-number {
+    font-weight: bold;
+    color: var(--accent-purple);
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: none; 
+    background-color: #8b5cf6; 
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.back-to-top:hover {
+    background-color: #7c3aed;
+    transform: translateY(-5px);
+}

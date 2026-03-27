@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Ammar Nagy</title>
+    <link rel="stylesheet" href="./bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg shadow-sm py-2 fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="./images/1.png" class="logo-light" style="width: 50px;" alt="Light Logo">
+                <img src="./images/1.png" class="logo-dark" style="width: 50px;" alt="Dark Logo">
+            </a>
+            
+            <div class="d-lg-none">
+                <label class="popup">
+                    <input type="checkbox" id="burger-check" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <div class="burger" tabindex="0">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+                    <li class="nav-item"><a class="nav-link px-lg-3" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-lg-3" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link px-lg-3" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link px-lg-3" href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <div class="d-flex justify-content-center pt-3 pt-lg-0">
+                    <label for="switch" class="toggle">
+                        <input type="checkbox" class="input" id="switch" />
+                        <div class="icon icon--moon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M9.528 1.718a.75.75 0 01.162.819A8.97 8.97 0 009 6a9 9 0 009 9 8.97 8.97 0 003.463-.69.75.75 0 01.981.98 10.503 10.503 0 01-9.694 6.46c-5.799 0-10.5-4.701-10.5-10.5 0-4.368 2.667-8.112 6.46-9.694a.75.75 0 01.818.162z"/></svg>
+                        </div>
+                        <div class="icon icon--sun">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/></svg>
+                        </div>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<section class="about-section py-5 mt-5">
+    <div class="container pt-5">
+        <div class="text-center mb-5">
+            <h2 class="display-4 fw-bold about-title">About <span>Me</span></h2>
+            <p class="lead opacity-75">A passionate Web Developer and UI Designer dedicated to crafting exceptional digital experiences.</p>
+        </div>
+
+        <div class="row g-5 align-items-center mb-5">
+            <div class="col-lg-6">
+                <div class="about-content">
+                    <p class="mb-4">
+                        I’m <strong>Ammar Nagy</strong>, a web developer and UI designer passionate about creating modern and user-friendly websites and applications. I focus on delivering clean code and attractive designs that ensure an exceptional user experience.
+                    </p>
+                    <div class="frontend-perks mt-4">
+                        <h5 class="fw-bold mb-3"><i class="bi bi-code-square me-2 text-primary"></i>Frontend Expertise:</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check2-circle me-2 text-success"></i> Pixel Perfect UI</li>
+                            <li class="mb-2"><i class="bi bi-check2-circle me-2 text-success"></i> Cross-browser Compatibility</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="feature-card">
+                            <div class="icon-box"><i class="bi bi-code-slash"></i></div>
+                            <h5>Clean Code</h5>
+                            <p>I write organized, scalable, and maintainable code.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="feature-card">
+                            <div class="icon-box"><i class="bi bi-palette"></i></div>
+                            <h5>Modern Design</h5>
+                            <p>I design contemporary interfaces that prioritize user experience.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="feature-card">
+                            <div class="icon-box"><i class="bi bi-lightning-charge"></i></div>
+                            <h5>Fast Performance</h5>
+                            <p>I ensure websites are fast and efficient across all devices.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="feature-card">
+                            <div class="icon-box"><i class="bi bi-award"></i></div>
+                            <h5>Quality Delivery</h5>
+                            <p>I commit to delivering professional work on time.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 text-center my-5 py-5 stats-container">
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="stat-item">
+                    <h3 class="fw-bold">15+</h3>
+                    <p>Projects Delivered</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="stat-item">
+                    <h3 class="fw-bold">60+</h3>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="stat-item">
+                    <h3 class="fw-bold">7</h3>
+                    <p>Countries</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="stat-item">
+                    <h3 class="fw-bold">4.9/5</h3>
+                    <p>Rating</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="stat-item">
+                    <h3 class="fw-bold">95+</h3>
+                    <p>Performance Score</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+                <div class="stat-item">
+                    <h3 class="fw-bold">2+</h3>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonials-section py-5">
+            <h3 class="text-center fw-bold mb-5">What My <span style="color: var(--span-color);">Clients Say</span></h3>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner text-center">
+                    <div class="carousel-item active">
+                        <div class="testimonial-card mx-auto">
+                            <i class="bi bi-quote fs-1 text-primary"></i>
+                            <p class="fs-5 italic mt-3">"Excellent work and fast delivery! Ammar is truly professional."</p>
+                            <h6 class="fw-bold mt-4">- Tech Solutions CEO</h6>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial-card mx-auto">
+                            <i class="bi bi-quote fs-1 text-primary"></i>
+                            <p class="fs-5 italic mt-3">"Highly recommended developer, attention to detail is amazing."</p>
+                            <h6 class="fw-bold mt-4">- Creative Agency</h6>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="skills-section py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold skills-title">Skilled <span>Programming Languages</span></h2>
+        </div>
+        
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+            <div class="col">
+                <div class="skill-card text-center">
+                    <div class="skill-icon-wrap mb-3">
+                       <img src="./images/html.png" alt=""> </div>
+                    <h5 class="skill-name">HTML5</h5>
+                    <div class="skill-meta mb-3">Expert</div>
+                    <div class="custom-progress">
+                        <div class="progress-fill" style="width: 99%;"></div>
+                    </div>
+                    <span class="skill-number">99%</span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="skill-card text-center">
+                    <div class="skill-icon-wrap mb-3">
+                        <img src="./images/css.png" alt="">
+                    </div>
+                    <h5 class="skill-name">CSS3</h5>
+                    <div class="skill-meta mb-3">Expert</div>
+                    <div class="custom-progress">
+                        <div class="progress-fill" style="width: 95%;"></div>
+                    </div>
+                    <span class="skill-number">95%</span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="skill-card text-center">
+                    <div class="skill-icon-wrap mb-3">
+                        <img src="./images/js.png" alt="">
+                    </div>
+                    <h5 class="skill-name">JavaScript</h5>
+                    <div class="skill-meta mb-3">Advanced</div>
+                    <div class="custom-progress">
+                        <div class="progress-fill" style="width: 90%;"></div>
+                    </div>
+                    <span class="skill-number">90%</span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="skill-card text-center">
+                    <div class="skill-icon-wrap mb-3">
+                        <img src="./images/bootstrap.png" alt="">
+                    </div>
+                    <h5 class="skill-name">Bootstrap</h5>
+                    <div class="skill-meta mb-3">Expert</div>
+                    <div class="custom-progress">
+                        <div class="progress-fill" style="width: 93%;"></div>
+                    </div>
+                    <span class="skill-number">93%</span>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="skill-card text-center">
+                    <div class="skill-icon-wrap mb-3">
+                        <img src="./images/tw.png" alt="">
+                    </div>
+                    <h5 class="skill-name">Tailwind CSS</h5>
+                    <div class="skill-meta mb-3">Proficient</div>
+                    <div class="custom-progress">
+                        <div class="progress-fill" style="width: 88%;"></div>
+                    </div>
+                    <span class="skill-number">88%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<button id="backToTop" class="back-to-top" title="Go to top">
+    <i class="bi bi-arrow-up-short"></i>
+</button>
+
+<script src="./bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="about.js"></script>
+</body>
+</html>

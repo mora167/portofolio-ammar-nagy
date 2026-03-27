@@ -1,0 +1,243 @@
+:root {
+  --nav-bg: #ffffff;
+  --body-bg: #f8f5ff;
+  --text-main: #2e1065;
+  --span-color: #8b5cf6;
+  --toggle-bg: #800080;
+  --burger-line: #333;
+  --btn-bg: #6b21a8;
+  --btn-text: #ffffff;
+  --card-bg: #ffffff;
+  --text-muted: #64748b;
+  --border-color: rgba(139, 92, 246, 0.15);
+  --overlay-bg: rgba(46, 16, 101, 0.88);
+  --tag-bg: rgba(139, 92, 246, 0.1);
+}
+
+[data-theme="dark"] {
+  --nav-bg: #2e1065;
+  --body-bg: #2e1065;
+  --text-main: #e9d5ff;
+  --span-color: #a78bfa;
+  --toggle-bg: #4c1d95;
+  --burger-line: #e9d5ff;
+  --btn-bg: #a78bfa;
+  --btn-text: #2e1065;
+  --card-bg: #3d1a7a;
+  --text-muted: #c4b5fd;
+  --border-color: rgba(167, 139, 250, 0.2);
+  --overlay-bg: rgba(46, 16, 101, 0.92);
+  --tag-bg: rgba(167, 139, 250, 0.15);
+}
+
+* { transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease; }
+
+body {
+  background-color: var(--body-bg);
+  color: var(--text-main);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  background-color: var(--nav-bg) !important;
+  border-bottom: 1px solid var(--border-color);
+  z-index: 1000;
+}
+.nav-link { color: var(--text-main) !important; font-weight: 500; }
+.nav-link:hover { color: var(--span-color) !important; }
+
+.logo-dark { display: none; }
+[data-theme="dark"] .logo-light { display: none; }
+[data-theme="dark"] .logo-dark { display: inline-block; }
+
+.toggle {
+  background-color: var(--toggle-bg);
+  width: 48px; height: 48px;
+  border-radius: 50%; display: grid; place-items: center;
+  cursor: pointer; transition: 0.3s;
+}
+.input { display: none; }
+.icon { grid-column: 1/1; grid-row: 1/1; transition: 0.5s; color: #fff; }
+.icon--sun { transform: scale(0); color: #ffcf33; }
+#switch:checked + .icon--moon { transform: rotate(360deg) scale(0); }
+#switch:checked ~ .icon--sun { transform: scale(1) rotate(360deg); }
+
+.popup input { display: none; }
+.burger {
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(0,0,0,0.05); width: 45px; height: 45px;
+  border-radius: 50%; cursor: pointer; position: relative; transition: 0.3s;
+}
+[data-theme="dark"] .burger { background: rgba(255,255,255,0.1); }
+.burger span {
+  height: 2px; width: 20px; background: var(--burger-line);
+  border-radius: 10px; position: absolute; transition: 0.3s;
+}
+.burger span:nth-child(1) { top: 15px; }
+.burger span:nth-child(2) { bottom: 15px; }
+.burger span:nth-child(3) { top: 50%; transform: translateY(-50%); }
+#burger-check:checked + .burger span:nth-child(1) { top: 50%; transform: translateY(-50%) rotate(45deg); }
+#burger-check:checked + .burger span:nth-child(2) { bottom: 50%; transform: translateY(50%) rotate(-45deg); }
+#burger-check:checked + .burger span:nth-child(3) { opacity: 0; transform: translateX(-20px); }
+
+.about-title { color: var(--text-main); }
+.about-title span { color: var(--span-color); }
+.text-muted { color: var(--text-muted) !important; }
+
+.projects-section {
+  background-color: var(--body-bg);
+}
+
+.project-card {
+  background-color: var(--card-bg) !important;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+[data-theme="dark"] .project-card {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+[data-theme="dark"] .projects-section {
+  background-color: var(--body-bg);
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  border-color: var(--span-color);
+}
+
+.project-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  height: 200px;
+  background: rgba(139, 92, 246, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-img-wrapper img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-img-wrapper img { transform: scale(1.1); }
+
+.project-overlay {
+  position: absolute; top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: var(--overlay-bg);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity 0.4s ease;
+}
+
+.project-card:hover .project-overlay { opacity: 1; }
+
+.view-project-btn {
+  background: var(--btn-bg);
+  color: var(--btn-text) !important;
+  padding: 10px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.view-project-btn:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}
+
+.project-content { padding: 20px; flex-grow: 1; }
+
+.project-title {
+  color: var(--text-main);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.project-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.project-tags { margin-bottom: 10px; }
+
+.project-tags span {
+  display: inline-block;
+  background: var(--tag-bg);
+  color: var(--span-color);
+  padding: 3px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin: 0 4px 6px 0;
+}
+
+.certificates-section {
+  background-color: var(--body-bg) !important;
+}
+
+.cert-card {
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  text-align: center;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.cert-card:hover {
+  transform: scale(1.03);
+  border-color: var(--span-color);
+}
+
+.cert-img-container {
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.cert-img-container img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.cert-card h5 { color: var(--text-main); font-weight: 700; }
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: none; 
+    background-color: #8b5cf6; 
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.back-to-top:hover {
+    background-color: #7c3aed;
+    transform: translateY(-5px);
+}
