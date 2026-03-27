@@ -74,7 +74,7 @@ The contact page. Contains contact info (email, phone, location), social media l
 
 ## � Live Demo
 
-[View Project](https://mora167.github.io/portofolio/)
+[View Project](https://mora167.github.io/portofolio-ammar-nagy/)
 
 ---
 
